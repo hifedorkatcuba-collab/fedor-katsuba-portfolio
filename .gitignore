@@ -1,0 +1,20 @@
+# Local backups and working files
+*.backup-*.html
+*.before-*.html
+*backup*.html
+_codex_*
+*.py
+*.zip
+Archive/
+
+# Legacy pages not used by the production entry point
+process-character.html
+README-unbundled.txt
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*~
